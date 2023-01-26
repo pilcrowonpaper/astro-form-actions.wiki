@@ -1,15 +1,15 @@
 These can be imported from `astro-form-actions`:
 
 ```ts
-import { handleFormSubmission } from "astro-form-actions";
+import { action } from "astro-form-actions";
 ```
 
-## `handleFormSubmission()`
+## `action()`
 
 Handles all POST requests sent to the page.
 
 ```ts
-const handleFormSubmission: (
+const action: (
   astroGlobal: Astro,
   handle: (
     formData: FormData

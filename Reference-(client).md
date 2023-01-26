@@ -20,18 +20,18 @@ type ResolvedJsonResult = {
 	type: "resolved";
 	body: Record<string, any>;
 	error: null;
-	redirect_location: null;
+	redirectLocation: null;
 };
 type RejectedJsonResult = {
 	type: "rejected";
 	body: null;
 	error: Record<string, any>;;
-	redirect_location: null;
+	redirectLocation: null;
 };
 type RedirectJsonResult = {
 	type: "redirect";
 	body: null;
 	error: null;
-	redirect_location: string;
+	redirectLocation: string;
 };
 ```
